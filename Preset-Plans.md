@@ -38,7 +38,9 @@ recalling preset 00 is a blank sequencer
 
 ## Preset Preferences
 
-Preset preferences are defined by the preset you are on as well as the button preference options.
+Preset preferences are defined by the preset IFF you are on a saved preset, otherwise they are defined by the preset preferences globally. In other words, if you are on preset 00-09, you have a global preference setting of scale/hex-to-note-map then when you save a preset it saves with that CURRENT global preference, but is recalled with whatever preference it was saved with.
+
+
 As of now, there are up to two preference options depending on what preset you are on.
 
 ### Plug in Manta
@@ -65,7 +67,6 @@ As of now, there are up to two preference options depending on what preset you a
 * If you hit save while in preset 00 (blank sequencer slot), you jump to the lowest empty (non-written) preset slot. If all slots have been written to, then go to slot 10.
 * Hit save again, saves the preset in that slot, navigates the user to that slot and stops the 7-seg flashing.
 * When you modify a preset, in order to avoid unintentionally leaving to another preset and losing saved progress, when you move to another preset the 7-seg will flash and stay in the same preset until you either A) save or B) hit up/down again in order to continue without saving.
-
 
 
 ## Possible Randomized Initial Preset Memory
