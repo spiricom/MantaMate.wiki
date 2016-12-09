@@ -45,6 +45,7 @@ As of now, there are up to two preference options depending on what preset you a
 #### Preset 01-04 (keyboard mapped modes)
 * Scale
 * Hex-to-note-map, as in keyboard style/accordion/fifths/etc.
+
 #### All other presets
 * Scale
 
