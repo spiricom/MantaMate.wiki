@@ -59,4 +59,19 @@ As of now, there are up to two preference options depending on what preset you a
 
 ## Saving and loading presets
 
+### Saving a preset
+* Save button does nothing unless in sequencer (preset 00, 10-99 while Manta is plugged in).
+* When you hit save, the number on the 7-seg begins to flash. you can then navigate between preset 10-99 to choose a save slot. If the preset already has a saved preset there, the right decimal point will on (non-flashing) to indicate the slot is already in use (otherwise the decimal point light is off). 
+* If you hit save while in preset 00 (blank sequencer slot), you jump to the lowest empty (non-written) preset slot. If all slots have been written to, then go to slot 10.
+* Hit save again, saves the preset in that slot, navigates the user to that slot and stops the 7-seg flashing.
 * When you modify a preset, in order to avoid unintentionally leaving to another preset and losing saved progress, when you move to another preset the 7-seg will flash and stay in the same preset until you either A) save or B) hit up/down again in order to continue without saving.
+
+
+
+## Possible Randomized Initial Preset Memory
+On boot
+* Check if first boot byte is written, if not
+* Randomize all 10-99 presets
+* Write a special value to first EEPROM byte to indicate first boot occurred
+
+This requires each preset has an indicator byte whether or not user has stored in the slot to distinguish between non-stored and stored presets.
