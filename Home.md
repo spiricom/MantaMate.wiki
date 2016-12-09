@@ -1,1 +1,1 @@
-Welcome to the MantaMate wiki!
+This Wiki will hold development plans that are beyond the scope of single issues.
