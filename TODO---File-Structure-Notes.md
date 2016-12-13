@@ -16,8 +16,7 @@ File structure:
           these files are called when a device is plugged in, and they start the process of "installing" the device, which involves allocating memory and other things. It then "enables" the device, and that function should just start the trans_report function and set any initialization that is device-specific (like the manta led control mode). It also calls the UHI_X_X_CHANGE function to set a variable to true letting the rest of the code know that a particular device has been plugged in. 
      Once the "trans_report" function has been called, transactions begin via the uhd_ep_run function call, and when they are finished they call "report_reception". "report_reception" functions then put the data received into the proper place (our own buffers we can read) and starts the next transfer.  
      The uninstall functions do the opposite of install.
-
-one issue, currently, the UHI_X_X_CHANGE functions are mapped to our "ui_uhi_x_change" functions in the ui.c file. This mapping happens in conf_usb_host. These functions just set certain variables to say that something is plugged in or not, maybe they should live in main instead? conf_usb_host also maps the UHI_MIDI_RX_NOTIFY function to a function in our ui.c file, which should probably live in a separate midi-specific c file. 
+     One issue, currently, the UHI_X_X_CHANGE functions are mapped to our "ui_uhi_x_change" functions in the ui.c file. This mapping happens in conf_usb_host. These functions just set certain variables to say that something is plugged in or not, maybe they should live in main instead? conf_usb_host also maps the UHI_MIDI_RX_NOTIFY function to a function in our ui.c file, which should probably live in a separate midi-specific c file. 
 
 
 > conf_usb_host does several things
@@ -61,7 +60,7 @@ Right now, this one calls main_sof_action, which lives in main, (whereas the hos
 
      
 12/12
-- MantaMate market tactics:
+- MantaMate accessories?
     - bluetooth midi product?
     - mini usb controller? triple-axis accelerometer/gyro + button controller. 
 
