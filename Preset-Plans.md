@@ -2,10 +2,10 @@ Functionality for the preset modes on the MantaMate 7-seg display panel.
 
 Key guide for interpreting presets on the 7-seg. Development guide (not yet implemented)
 
-## Main Preset (strictly based on what's displayed
+## Main Preset (strictly based on what's displayed)
 
 ### Plug in Manta
-* 00 (default) = sequencear
+* 00 (default) = sequencer
 * 01 = keyboard mono
 * 02 = keyboard duophonic
 * 03 = keyboard triophonic
