@@ -12,6 +12,7 @@ Key guide for interpreting presets on the 7-seg. Development guide (not yet impl
 * 04 = keyboard tetraphonic
 * 05 = single triggers on bottom 12 sensors
 * 06 = single CV outs on bottom 12 sensors
+* 07-09 = combinations of triggers, CV outs, sliders
 * 10 - 99 = user presets
 when you hit save and you were on 00, it jumps to 10
 when you hit save and you are on 10-99 it stays where it was
