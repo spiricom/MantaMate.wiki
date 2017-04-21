@@ -35,6 +35,7 @@ recalling preset 00 is a blank sequencer
 * 04 = keyboard tetraphonic
 * 05 = single triggers on midi note 60-72
 * 06 = low resolution CVs on CC# (7-bit mode for easy DAW control)
+* 07 = High resolution CVs instead of pitch
 
 
 ## Preset Preferences
